@@ -5,7 +5,7 @@
 ㅤㅤ𓈒 𓈒 𓈒 fruitcake monoshipper but any1 who multiships are welcome! ㅤㅤㅤㅤㅤ~ ㅤㅤㅤㅤ ᴊᴜꜱᴛ ꜰᴏʀ ꜰᴜɴ  (~ ‾‾∇‾‾ )~
 
 <p align="right">╰•🅿•🅴•🅰•🅲•🅴–🅻•🅾•🆅•🅴–🆄•🅽•🅸•🆃•🆈–🆁•🅴•🆂•🅿•🅴•🅲•🆃•╯ 🍬🪽ㅤ#BeHappiㅤㅤㅤㅤ <br>
- 💊☮️💖🎶 ⌣⌣ Seen at SPAWN and BAKERY with mi <a href="https://github.com/itr-apped">bff</a> ☉ ‿ ⚆ ⏖ㅤㅤ⌣⌣ 🍭ㅤ☻´ཀ` 🌈ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ</p>
+ 💊☮️💖🎶 ⌣⌣ Seen at SPAWN and BAKERY with mi <a href="https://github.com/ikedaren88">bff</a> ☉ ‿ ⚆ ⏖ㅤㅤ⌣⌣ 🍭ㅤ☻´ཀ` 🌈ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ</p>
 ⬛🟥⬛🟪⬛🟦⬛🟩⬛🟨⬛🟧⬛🟥⬛ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤanim8r, webdev, art school ♡ computer science<br>
 🟧⬛🟥⬛🟪⬛🟦⬛🟩⬛🟨⬛🟧⬛🟥ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<a href="https://lessthanthree.online/">MY WEBSITE</a> ++ ◝(ᵔᗜᵔ)◜<br>
 ⬛🟧⬛🟥⬛🟪⬛🟦⬛🟩⬛🟨⬛🟧⬛ㅤㅤㅤㅤㅤㅤㅤㅤ <a href="https://x.com/lessthqnthree/">twt</a>, <a href="https://instagram.com/lessthqnthree">ig</a>, <a href="https://www.youtube.com/@lessthqnthree">yt</a>
