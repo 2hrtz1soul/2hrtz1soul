@@ -1,5 +1,22 @@
 ![](https://file.garden/ZZSxuqU5uT7zKhQh/git/image_2026-12-30_114841448.png)
-Hia all!!!! I'm  VINNIe!!
-| DNI | BYI |
-|:--------|------:|
-| wip | wip |
+<p align="center">🌈 ~~ <strong>VINNI</strong>(e)! ~ 〜⁠(⁠꒪⁠꒳⁠꒪⁠)⁠〜 ｄａｎｃｉｎｇ ｓｏｍｅｗｈｅｒｅ．．．♪┏(・o･)┛♪</p>
+ㅤㅤㅤㅤㅤㅤㅤㅤ𓈒 8teen    ⸺     Bigenderlesbothing ⏖ I LOVE <a href="https://alienfriend.nekoweb.org/">NICOLE</a> (˶ ˘ ³˘)ˆᵕ ˆ˶) ㅤ⌣⌣⌣ㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+
+<p align="right">⌣⌣ Seen at SPAWN and BAKERY with mi <a href="https://github.com/itr-apped">bff</a> ☉ ‿ ⚆⏖ㅤㅤ⌣⌣ 🍭ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ</p>
+⬛🟥⬛🟪⬛🟦⬛🟩⬛🟨⬛🟧⬛🟥⬛ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤanim8r, webdev, art school ♡ computer science<br>
+🟧⬛🟥⬛🟪⬛🟦⬛🟩⬛🟨⬛🟧⬛🟥ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<a href="https://lessthanthree.online/">MY WEBSITE</a> ++ ◝(ᵔᗜᵔ)◜<br>
+⬛🟧⬛🟥⬛🟪⬛🟦⬛🟩⬛🟨⬛🟧⬛ㅤㅤㅤㅤㅤㅤㅤㅤ <a href="https://x.com/lessthqnthree/">twt</a>, <a href="https://instagram.com/lessthqnthree">ig</a>, <a href="https://www.youtube.com/@lessthqnthree">yt</a>
+🌈 #HHC4EVER 🎉
+<p align="right"> I am a generally very awkward person and struggle to keep a convo if i don't know you to well and might seem a bit rude</p>
+
+
+<p align="center"><img src="https://file.garden/ZZSxuqU5uT7zKhQh/BIG/peace.webp"></p>
+<p align="center"> <a href="https://on.soundcloud.com/H9vIw5QtZ2MAWz4VKq">♬</a>◞ <a href="https://on.soundcloud.com/pISSwwllPbm01DL2D9">♬</a>◞ <a href="https://on.soundcloud.com/q7uQblQQCs4pY32BcY">♬</a></p>
+<p align="center">🦄🍭🧁🌈▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄🦄🍭🧁🌈</p>
+<div align="center">
+  📍ID, JKT<br>
+<details>
+  <summary><strong>DNI</strong></summary>
+  I don't have a very specific list but PLEASE do not interact if you're <strong>&lt17</strong>!!! Basic DNI, TERF. Anythin else I just hide/block freely
+</details>
+</div>
