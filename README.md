@@ -6,7 +6,7 @@
 
 <p align="right">╰•🅿•🅴•🅰•🅲•🅴–🅻•🅾•🆅•🅴–🆄•🅽•🅸•🆃•🆈–🆁•🅴•🆂•🅿•🅴•🅲•🆃•╯ 🍬🪽ㅤ#BeHappiㅤㅤㅤㅤ <br>
  💊☮️💖🎶 ⌣⌣ Seen at SPAWN and BAKERY with mi <a href="https://github.com/ikedaren88">bff</a> ☉ ‿ ⚆ ⏖ㅤㅤ⌣⌣ 🍭ㅤ☻´ཀ` 🌈ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ</p>
-⬛🟥⬛🟪⬛🟦⬛🟩⬛🟨⬛🟧⬛🟥⬛ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤanim8r, webdev, art school ♡ computer science<br>
+⬛🟥⬛🟪⬛🟦⬛🟩⬛🟨⬛🟧⬛🟥⬛ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤanim8r, webdev, art school ♡ computer science<br>
 🟧⬛🟥⬛🟪⬛🟦⬛🟩⬛🟨⬛🟧⬛🟥ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<a href="https://lessthanthree.online/">MY WEBSITE</a> ++ ◝(ᵔᗜᵔ)◜<br>
 ⬛🟧⬛🟥⬛🟪⬛🟦⬛🟩⬛🟨⬛🟧⬛ㅤㅤㅤㅤㅤㅤㅤㅤ <a href="https://x.com/lessthqnthree/">twt</a>, <a href="https://instagram.com/lessthqnthree">ig</a>, <a href="https://www.youtube.com/@lessthqnthree">yt</a>
 🌈 #HHC4EVER 🎉
@@ -18,6 +18,10 @@
 <details>
   <summary><strong>DNI</strong></summary>
   I don't have a very specific list but PLEASE do not interact if you're <strong>&lt17</strong>!!! Basic DNI, TERF. Anythin else I just hide/block freely
+</details>
+<details>
+  <summary><strong>XTRA</strong></summary>
+  I befriend/follow people blindly!!!! if i happen to follow or am friends with someone weird just lmk instead of associating me with them automatically!!!!!!!!!!!!!!!!!!
 </details>
 </div>
 <p align="center">🦄🍭🧁🌈▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄🦄🍭🧁🌈</p>
