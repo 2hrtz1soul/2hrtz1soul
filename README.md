@@ -7,7 +7,7 @@
 <p align="right">╰•🅿•🅴•🅰•🅲•🅴–🅻•🅾•🆅•🅴–🆄•🅽•🅸•🆃•🆈–🆁•🅴•🆂•🅿•🅴•🅲•🆃•╯ 🍬🪽ㅤ#BeHappiㅤㅤㅤㅤ <br>
  💊☮️💖🎶 ⌣⌣ Seen at SPAWN and BAKERY with mi <a href="https://github.com/ikedaren88">bff</a> ☉ ‿ ⚆ ⏖ㅤㅤ⌣⌣ 🍭ㅤ☻´ཀ` 🌈ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ</p>
 ⬛🟥⬛🟪⬛🟦⬛🟩⬛🟨⬛🟧⬛🟥⬛ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤanim8r, webdev, art school ♡ computer science<br>
-🟧⬛🟥⬛🟪⬛🟦⬛🟩⬛🟨⬛🟧⬛🟥ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<a href="https://lessthanthree.online/">MY WEBSITE</a> ++ ◝(ᵔᗜᵔ)◜<br>
+🟧⬛🟥⬛🟪⬛🟦⬛🟩⬛🟨⬛🟧⬛🟥ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<a href="https://lessthanthree.online/">MY WEBSITE</a> ++ ◝(ᵔᗜᵔ)◜ moots c+h friendly!<br>
 ⬛🟧⬛🟥⬛🟪⬛🟦⬛🟩⬛🟨⬛🟧⬛ㅤㅤㅤㅤㅤㅤㅤㅤ <a href="https://x.com/lessthqnthree/">twt</a>, <a href="https://instagram.com/lessthqnthree">ig</a>, <a href="https://www.youtube.com/@lessthqnthree">yt</a>
 🌈 #HHC4EVER 🎉
 <p align="right"> I am a generally very awkward person and struggle to keep a convo if i don't know you too well and might seem a bit rude in tone</p>
