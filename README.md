@@ -17,11 +17,11 @@
   📍ID, JKT<br>
 <details>
   <summary><strong>DNI</strong></summary>
-  I don't have a very specific list but PLEASE do not interact if you're <strong>&lt17</strong>!!! Basic DNI, TERF. Anythin else I just hide/block freely
+  I don't have a very specific list but PLEASE do not interact if you're <strong>&lt17</strong>!!! Basic DNI, TERF. Anythin else I just hide/block freely.
 </details>
 <details>
   <summary><strong>XTRA</strong></summary>
-  I befriend/follow people blindly!!!! if i happen to follow or am friends with someone weird just lmk instead of associating me with them automatically!!!!!!!!!!!!!!!!!! i do NOT want to be dragged into drama! i have better things to worry about rather than pony town drama
+  I befriend/follow people blindly! if i happen to follow or am friends with someone weird just lmk instead of associating me with them automatically! i do NOT want to be dragged into drama! i have better things to worry about rather than pony town drama. i am generally never close to anyone here unless people in my party so i do not really know anything going on in here :T
 </details>
 </div>
 <p align="center">🦄🍭🧁🌈▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄🦄🍭🧁🌈</p>
