@@ -17,7 +17,7 @@
   📍ID, JKT<br>
 <details>
   <summary><strong>DNI</strong></summary>
-  I don't have a very specific list but PLEASE do not interact if you're <strong>&lt17</strong>!!! Basic DNI, TERF. Anythin else I just hide/block freely.
+  I don't have a very specific list but PLEASE do not interact if you're <strong>&lt17</strong>!!! <a href="https://basicdni.carrd.co">Basic DNI</a>, TERF. Anythin else I just hide/block freely.
 </details>
 <details>
   <summary><strong>XTRA</strong></summary>
