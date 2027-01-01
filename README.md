@@ -21,7 +21,7 @@
 </details>
 <details>
   <summary><strong>XTRA</strong></summary>
-  I befriend/follow people blindly!!!! if i happen to follow or am friends with someone weird just lmk instead of associating me with them automatically!!!!!!!!!!!!!!!!!!
+  I befriend/follow people blindly!!!! if i happen to follow or am friends with someone weird just lmk instead of associating me with them automatically!!!!!!!!!!!!!!!!!! i do NOT want to be dragged into drama! i have better things to worry about rather than pony town drama
 </details>
 </div>
 <p align="center">🦄🍭🧁🌈▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄🦄🍭🧁🌈</p>
